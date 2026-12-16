@@ -1,0 +1,7 @@
+# Ignore large embedding cache and local secrets/env files
+data/cache_embeddings.npz
+.env
+*.secrets*
+*credentials*
+__pycache__/
+*.pyc

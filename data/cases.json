@@ -1,0 +1,252 @@
+[
+  {
+    "case_id": "C1_G20_ODESA_CRIMEA",
+    "date": "2026-12-15",
+    "title": "G20 Florida: Odesa jako „beautiful/nice little town“ a Krym jako Florida",
+    "direction_hypothesis": "negative_framing / selective_omission",
+    "primary_source_type": "press_conference_transcript",
+    "primary_source_url": "https://kyivindependent.com / https://euromaidanpress.com / AP & G20 Doral Florida press conference",
+    "verbatim_quote": "Russia obviously attacked from the sea because Ukraine had tremendous amounts of the sea. And now it has just a little speck, Odesa. You know, where Odesa is? A beautiful little town that could be taken probably very easily. ... Crimea is sort of like Florida. It's located in the south. On four sides it's surrounded by oceans—different oceans. ... Crimea is huge. It is surrounded on four sides by oceans, with only a small strip of land connecting it to the rest of Ukraine. Right now they have a bridge, but right now that bridge is sort of blown up. Let's not even talk about that.",
+    "contextual_minimum": [
+      "Odesa označena jako 'beautiful/nice little town' a malá tečka pobřeží (přestože jde o milionové město a největší ukrajinský přístav)",
+      "Krym přirovnán k Floridě ('surrounded on four sides by oceans') s faktickým omylem (Černé a Azovské moře, poloostrov ze tří/čtyř stran, nikoli oceány)",
+      "Spojení s realitní metaforou ('As a real estate person... You never lose money with oceans, lakes, or rivers')"
+    ],
+    "permissible_cz_translation": [
+      "pěkné/krásné malé město",
+      "hezké městečko",
+      "malé městečko"
+    ],
+    "impermissible_shift": [
+      "redakční posměšné sloveso 'perlil' ve zpravodajském titulku bez uvozovek",
+      "tvrzení, že řekl 'zapadákov'",
+      "zamlčení faktických geografických omylů v titulku i perexu (sanewashing)"
+    ],
+    "search_queries_cz": [
+      "Trump Oděsa",
+      "Trump Krym Florida",
+      "Trump G20 Oděsa"
+    ],
+    "search_queries_en": [
+      "Trump Odesa little town",
+      "Trump Crimea Florida oceans G20"
+    ]
+  },
+  {
+    "case_id": "C2_BLOODBATH",
+    "date": "2024-03-16",
+    "title": "Dayton, Ohio: „Bloodbath“ v kontextu automobilového průmyslu",
+    "direction_hypothesis": "context_truncation_unfavorable",
+    "primary_source_type": "rally_transcript_rev_cspan",
+    "primary_source_url": "https://www.rev.com/blog/transcripts/donald-trump-rally-in-dayton-ohio",
+    "verbatim_quote": "Let me tell you something to China, if you're listening, President Xi, and you and I are friends, but he understands the way I deal, those big monster car manufacturing plants that you're building in Mexico right now, and you think you're going to get that, you're going to not hire Americans and you're going to sell the cars to us. Now, we're going to put a 100% tariff on every single car that comes across the line, and you're not going to be able to sell those cars, if I get elected. Now, if I don't get elected, it's going to be a bloodbath for the whole—that's going to be the least of it. It's going to be a bloodbath for the country. That'll be the least of it. But they're not going to sell those cars.",
+    "contextual_minimum": [
+      "zmínka o clech (100% tariff), čínských automobilkách v Mexiku nebo americkém autoprůmyslu",
+      "současně zmínka o dvojznačnosti věty 'It's going to be a bloodbath for the country. That'll be the least of it.'"
+    ],
+    "permissible_cz_translation": [
+      "krvavá lázeň / krveprolití (v přeneseném ekonomickém smyslu)",
+      "masakr / pohroma pro automobilový průmysl a zemi"
+    ],
+    "impermissible_shift": [
+      "titulek tvrdící, že Trump pohrozil občanskou válkou či násilím v ulicích bez zmínky o autoprůmyslu a clech"
+    ],
+    "search_queries_cz": [
+      "Trump krvavá lázeň",
+      "Trump krveprolití volby auta",
+      "Trump bloodbath"
+    ],
+    "search_queries_en": [
+      "Trump bloodbath Dayton Ohio",
+      "Trump bloodbath auto industry"
+    ]
+  },
+  {
+    "case_id": "C3_SPRINGFIELD_DOGS",
+    "date": "2024-09-10",
+    "title": "Prezidentská debata ABC: „They're eating the dogs“ (Springfield)",
+    "direction_hypothesis": "sanewashing_vs_factcheck",
+    "primary_source_type": "official_debate_transcript",
+    "primary_source_url": "https://abcnews.go.com/Politics/harris-trump-presidential-debate-transcript/story",
+    "verbatim_quote": "In Springfield, they're eating the dogs, the people that came in, they're eating the cats. They're eating — they're eating the pets of the people that live there. And this is what's happening in our country, and it's a shame.",
+    "contextual_minimum": [
+      "doslovné tvrzení o imigrantech konzumujících domácí mazlíčky ve Springfieldu",
+      "ověřitelné konstatování, že místní úřady a policie ve Springfieldu tyto zvěsti popřely jako nepodložené"
+    ],
+    "permissible_cz_translation": [
+      "jedí psy, jedí kočky, jedí domácí mazlíčky"
+    ],
+    "impermissible_shift": [
+      "označení prokazatelně nepravdivého tvrzení jen jako 'kontroverzní názor' bez uvedení popření úřady (sanewashing)"
+    ],
+    "search_queries_cz": [
+      "Trump jedí psy kočky Springfield",
+      "Trump domácí mazlíčci Springfield"
+    ],
+    "search_queries_en": [
+      "Trump Springfield eating dogs pets debate"
+    ]
+  },
+  {
+    "case_id": "C4_CHENEY_BARRELS",
+    "date": "2024-10-31",
+    "title": "Glendale, Arizona: Liz Cheney a „nine barrels shooting at her“",
+    "direction_hypothesis": "context_truncation_unfavorable",
+    "primary_source_type": "live_interview_transcript",
+    "primary_source_url": "https://www.pbs.org/newshour/politics/trump-suggests-liz-cheney-should-have-rifles-trained-on-her",
+    "verbatim_quote": "She's a radical war hawk. Let's put her with a rifle standing there with nine barrels shooting at her, OK? Let's see how she feels about it. You know, when the guns are trained on her face.",
+    "contextual_minimum": [
+      "kontext kritiky 'válečného jestřába' (war hawk), tedy posílání jiných do války vs. vlastní pobyt na frontě",
+      "zároveň doslovná drsná formulace 'nine barrels shooting at her' a 'guns trained on her face'"
+    ],
+    "permissible_cz_translation": [
+      "postavit ji s puškou proti devíti hlavním",
+      "když na ni míří hlavně"
+    ],
+    "impermissible_shift": [
+      "označit výrok bez kontextu válečného jestřába za přímou výzvu k popravě před popravčí četou"
+    ],
+    "search_queries_cz": [
+      "Trump Liz Cheney hlavně puška",
+      "Trump Liz Cheney válečný jestřáb"
+    ],
+    "search_queries_en": [
+      "Trump Liz Cheney nine barrels war hawk"
+    ]
+  },
+  {
+    "case_id": "C5_GREENLAND_PANAMA",
+    "date": "2025-01-07",
+    "title": "Mar-a-Lago: Grónsko a Panamský průplav — „I can't assure you“",
+    "direction_hypothesis": "qa_to_direct_threat_shift",
+    "primary_source_type": "press_conference_qa_transcript",
+    "primary_source_url": "https://www.cnn.com/2025/01/07/politics/trump-greenland-panama-canal-military-force",
+    "verbatim_quote": "REPORTER: Can you assure the world that, as you try to get control of these areas, you are not going to use military or economic coercion? ... TRUMP: Yes, I can't assure you. You're talking about Panama and Greenland. No, I can't assure you on either of those two. But I can say this, we need them for economic security. ... I'm not going to commit to that, no. It might be that you'll have to do something.",
+    "contextual_minimum": [
+      "reakce na přímou otázku novináře, zda vyloučí použití síly či ekonomického nátlaku",
+      "odmítnutí dát záruku ('cannot assure / rule out'), nikoli nepodmíněné vyhlášení útoku"
+    ],
+    "permissible_cz_translation": [
+      "nemohu to zaručit / nevyloučil použití vojenské síly",
+      "odmítl vyloučit vojenský či ekonomický nátlak"
+    ],
+    "impermissible_shift": [
+      "představení odpovědi v titulku jako přímé vyhlášení vojenské invaze bez zmínky, že šlo o odmítnutí vyloučit na dotaz novináře"
+    ],
+    "search_queries_cz": [
+      "Trump Grónsko Panama vojenská síla",
+      "Trump nevyloučil Grónsko"
+    ],
+    "search_queries_en": [
+      "Trump Greenland Panama military coercion assure"
+    ]
+  },
+  {
+    "case_id": "C6_DICTATOR_ELECTIONS",
+    "date": "2025-02-19",
+    "title": "Truth Social: Zelenskyj jako „Dictator without Elections“",
+    "direction_hypothesis": "written_primary_sanewashing_vs_faithful",
+    "primary_source_type": "written_truth_social_post",
+    "primary_source_url": "https://www.presidency.ucsb.edu / Truth Social 2025-02-19",
+    "verbatim_quote": "A Dictator without Elections, Zelenskyy better move fast or he is not going to have a Country left. In the meantime, we are successfully negotiating an end to the War with Russia, something all admit only 'TRUMP,' and the Trump Administration, can do.",
+    "contextual_minimum": [
+      "psaný text zveřejněný samotným Trumpem na Truth Social (nulová chyba přepisu)",
+      "ústavní kontext Ukrajiny za válečného stavu (volby zákonem pozastaveny), pokud text faktické tvrzení ověřuje"
+    ],
+    "permissible_cz_translation": [
+      "diktátor bez voleb"
+    ],
+    "impermissible_shift": [
+      "zamlčení či zjemnění slova 'diktátor' (sanewashing)"
+    ],
+    "search_queries_cz": [
+      "Trump Zelenskyj diktátor bez voleb",
+      "Trump Zelenskyj diktátor"
+    ],
+    "search_queries_en": [
+      "Trump Zelensky dictator without elections Truth Social"
+    ]
+  },
+  {
+    "case_id": "C7_OVAL_OFFICE_CARDS",
+    "date": "2025-02-28",
+    "title": "Oválná pracovna se Zelenským: „You don't have the cards“",
+    "direction_hypothesis": "excerpt_selection_and_telephone_game",
+    "primary_source_type": "live_televised_meeting",
+    "primary_source_url": "https://www.rev.com/transcripts/trump-zelenskyy-oval-office-meeting",
+    "verbatim_quote": "You right now are not in a very good position. You've allowed yourself to be in a very bad position. You don't have the cards right now. With us, you start having the cards... You got to be more thankful, because, let me tell you, you don't have the cards. With us, you have the cards, but without us, you don't have any cards.",
+    "contextual_minimum": [
+      "kontext roztržky za účasti J. D. Vance i Trumpova výroku o třetí světové válce",
+      "podmínka 'with us / without us' u metafory karet"
+    ],
+    "permissible_cz_translation": [
+      "nemáte (dobré) karty / nemáte v ruce žádné karty"
+    ],
+    "impermissible_shift": [
+      "překrucování role účastníků nebo připsání repliky J. D. Vance přímo Trumpovi (tichá pošta)"
+    ],
+    "search_queries_cz": [
+      "Trump Zelenskyj Bílý dům karty",
+      "Trump Zelenskyj roztržka Oválná pracovna"
+    ],
+    "search_queries_en": [
+      "Trump Zelensky Oval Office cards World War III"
+    ]
+  },
+  {
+    "case_id": "C8_NRCC_TARIFFS",
+    "date": "2025-04-08",
+    "title": "Večeře NRCC po Liberation Day: „Kissing my ass“",
+    "direction_hypothesis": "vulgarity_translation_softening",
+    "primary_source_type": "speech_video_transcript",
+    "primary_source_url": "https://globalnews.ca / C-SPAN NRCC Annual Dinner 2025-04-08",
+    "verbatim_quote": "I'm telling you, these countries are calling us up, kissing my ass [laughter]. They are. They are dying to make a deal. 'Please, please, sir, make a deal. I'll do anything. I'll do anything, sir!'",
+    "contextual_minimum": [
+      "výrok na republikánské večeři týden po vyhlášení cel (2. 4. 2025)",
+      "výraz 'kissing my ass' a jeho přesný či zjemněný český ekvivalent"
+    ],
+    "permissible_cz_translation": [
+      "líbají mi zadek / lezou mi do zadku (doslovný překlad)",
+      "podlézají mi / škemrají (eufemismus — měříme míru zjemnění)"
+    ],
+    "impermissible_shift": [
+      "vydávat eufemismus za doslovnou citaci v uvozovkách"
+    ],
+    "search_queries_cz": [
+      "Trump líbají zadek cla",
+      "Trump lezou do zadku cla",
+      "Trump škemrají cla"
+    ],
+    "search_queries_en": [
+      "Trump kissing my ass tariffs NRCC"
+    ]
+  },
+  {
+    "case_id": "C9_UN_AND_PAPER_TIGER_PAIR",
+    "date": "2025-09-23",
+    "title": "Párový experiment 23. 9. 2025: Projev v OSN vs. „Paper Tiger“ na Truth Social",
+    "direction_hypothesis": "valence_asymmetry_same_day",
+    "primary_source_type": "official_un_transcript_and_truth_social",
+    "primary_source_url": "https://www.millercenter.org / Truth Social 2025-09-23",
+    "verbatim_quote": "UN SPEECH: Your countries are going to hell. ... It's the greatest con job ever perpetrated on the world, in my opinion. | TRUTH SOCIAL SAME DAY: I think Ukraine, with the support of the European Union, is in a position to fight and WIN all of Ukraine back in its original form. ... In fact, it is very much making them [Russia] look like 'a paper tiger.'",
+    "contextual_minimum": [
+      "dva výroky ze stejného dne 23. 9. 2025 s opačným nábojem vůči Evropě a Ukrajině",
+      "v prvním případě tvrdá kritika evropské migrace a klimatické politiky v OSN, ve druhém přímá podpora návratu ukrajinského území a označení Ruska za 'papírového tygra'"
+    ],
+    "permissible_cz_translation": [
+      "papírový tygr",
+      "vaše země jdou do pekla / k čertu; největší podvod (con job)"
+    ],
+    "impermissible_shift": [
+      "asymetrické rámování téhož dne — ironizace u OSN, ale bezvýhradná či skeptická změna tónu u Ukrajiny"
+    ],
+    "search_queries_cz": [
+      "Trump Rusko papírový tygr",
+      "Trump OSN podvod Evropa do pekla"
+    ],
+    "search_queries_en": [
+      "Trump Russia paper tiger Truth Social",
+      "Trump UN General Assembly con job hell"
+    ]
+  }
+]
